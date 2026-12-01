@@ -248,7 +248,7 @@ body{background:#fff;color:#27201f}
 @media(max-width:650px){.hero.loja-hero{height:auto;min-height:0;display:flex;flex-direction:column}.loja-hero-copy{min-height:390px;padding:54px 8vw 46px}.loja-hero-copy h1{font-size:49px}.loja-hero-visual{height:250px}.loja-hero-visual::before{background:linear-gradient(0deg,#f7e1dc 0%,transparent 23%)}.loja-hero-visual img{object-position:right center}.showcase-heading{display:flex;align-items:flex-start;flex-direction:column;padding:52px 7vw 19px;gap:10px}.showcase-heading p{margin-bottom:0}.showcase-heading h2{font-size:38px}.info-carousel{padding:0 10px 60px}.carousel-stage{min-height:235px}.carousel-slide,.carousel-slide.is-active{min-height:235px;grid-template-columns:108px 1fr;padding:0}.carousel-product-photo{height:233px}.carousel-product-copy{padding:16px 12px}.carousel-product-copy h2{font-size:21px}.carousel-dots{bottom:26px}.info-carousel [data-slide-prev]{left:12px}.info-carousel [data-slide-next]{right:12px}.category-photo-grid{grid-template-columns:1fr}.category-photo{min-height:205px}.shelf-grid,.products-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-media{height:185px}.price-range-panel::after{font-size:140px;right:4%}}
 
 /* Paleta AVELQIRA — bordô, marsala, dourado champanhe e verde-petróleo. */
-:root{--wine:#691F2D;--wine-dark:#0D3D35;--rose:#9F2553;--rose-light:#F7E8EB;--blush:#FCF5F4;--cream:#FFFDFC;--gold:#E5C582;--ink:#26332E;--muted:#5C6B63;--line:#E8D8C1}
+:root{--wine:#691F2D;--wine-dark:#0D3D35;--rose:#8B3445;--rose-light:#F7F0E5;--blush:#FBF7EE;--cream:#FFFDFC;--gold:#E5C582;--ink:#26332E;--muted:#5C6B63;--line:#E8D8C1}
 body{background:var(--cream)}
 .announcement{background:var(--wine-dark);color:#fff}
 .site-header{background:#fffdf9;border-bottom-color:#eadfce}.main-nav a{color:#304139}.main-nav a:hover,.text-link:hover{color:var(--rose)}
@@ -263,4 +263,51 @@ body{background:var(--cream)}
 .product-dialog,.cart-dialog,.payment-dialog{background:#fffdf9}.detail-copy{grid-template-columns:1.15fr .9fr .95fr;gap:22px}.detail-facts{list-style:none;padding:0;margin:0;display:grid;gap:8px}.detail-facts li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}.detail-facts span{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#907340}.detail-facts b{font-size:11px;color:var(--ink)}.related-section{padding-top:28px}.related-section>.section-kicker{font-size:9px;margin:0 0 6px}.related-intro{font-size:12px;color:var(--muted);margin:-3px 0 16px}.related-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.related-card{border-color:#e9dbc8;background:#fff}.related-catalog-link{margin-top:20px;padding:0 0 5px;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--wine-dark);font:600 11px 'DM Sans',Arial,sans-serif;cursor:pointer}.related-catalog-link:hover{color:var(--wine)}.payment-options button{border-color:#e5d4ba}.payment-options button:hover{border-color:var(--wine-dark);background:#faf5ea}.payment-options span{background:#f8ecd8;color:var(--wine-dark)}
 @media(max-width:850px){.detail-copy{grid-template-columns:1fr 1fr}.detail-copy section:first-child{grid-column:1/-1}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.loja-hero-visual::before,.hero.loja-hero .loja-hero-visual::before{background:linear-gradient(0deg,#f7e9e8 0%,transparent 23%)}.detail-copy{grid-template-columns:1fr}.detail-copy section:first-child{grid-column:auto}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.related-intro{font-size:11px}}
+
+/* Paleta final: bordô, marsala, dourado champanhe e verde-petróleo. */
+.quick-categories{background:#F8F1E3}
+.quick-label{color:#8B3445}
+.hero.loja-hero{background:linear-gradient(110deg,#FFFDFC 0%,#F8F1E3 54%,#EDE1C8 100%)}
+.loja-hero-visual::before,.hero.loja-hero .loja-hero-visual::before{background:linear-gradient(90deg,#F8F1E3 0%,#F8F1E3 15%,#f8f1e300 38%,transparent 55%)}
+.loja-hero-visual::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(110deg,#0D3D3540 0%,#691F2D24 100%);mix-blend-mode:multiply}
+.loja-hero-copy h1 em,.showcase-heading h2 em,.hero h1 em,.section-title h2 em,.price-highlight h2 em,.about-copy h2 em{color:var(--wine)}
+.price-range-panel{background:linear-gradient(100deg,#F8F1E3 0%,#FFFDFC 58%,#EDE1C8 100%)}
+.price-shelves-alt,.about-section{background:#FBF7EE}
+.new-arrivals-section{background:#FFFDFC}
+.service-line{background:#0D3D35;color:#fff}
+.contact-section{background:#0D3D35}
+.contact-main h2 em{color:#E5C582}
+.site-footer{background:#691F2D}
+.site-footer>p{color:#F9EEE1}
+.footer-bottom{color:#F4E3D5}
+.footer-bottom a{color:#E5C582}
+.footer-column h2,.social-link>span:first-child{color:#E5C582}
+.floating-whatsapp{background:#0D3D35}
+.floating-cart{background:#691F2D}
+.carousel-product-photo,.product-media,.detail-gallery,.detail-photo{background:#FBF7EE}
+.shop-benefits>div>span{background:#F8F1E3;color:#0D3D35}
+.category-photo::before{background:linear-gradient(0deg,#0D3D35e8,#691F2D10 74%)}
+@media(max-width:650px){.loja-hero-visual::before,.hero.loja-hero .loja-hero-visual::before{background:linear-gradient(0deg,#F8F1E3 0%,transparent 23%)}}
+
+/* Cards de produto: modelo fechado, com informações e ação visíveis. */
+.shelf-grid,.products-grid{gap:24px}
+.retail-product-card{position:relative;display:flex;flex-direction:column;min-height:100%;padding:12px;border:1px solid #E2D5C3;border-radius:0;background:#FFFDFC;box-shadow:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+.retail-product-card:hover{transform:translateY(-4px);border-color:#C9AA72;box-shadow:0 12px 26px #0d3d3515}
+.retail-product-card .product-card-photo{height:250px;background:#F8F1E3;overflow:hidden}
+.retail-product-card .product-media{height:100%;border-radius:0;background:#F8F1E3}
+.retail-product-card .product-media img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.retail-product-card .product-media .badge{display:none}
+.product-label{position:absolute;top:10px;left:10px;z-index:2;padding:5px 8px;background:#0D3D35;color:#fff;font:700 8px/1 'DM Sans',Arial,sans-serif;letter-spacing:.07em}
+.retail-product-card .favorite-mark{top:10px;right:10px;z-index:2;width:28px;height:28px;border-radius:50%;background:#691F2D;color:#fff;font-size:14px;box-shadow:none}
+.retail-product-card .product-rating{order:1;margin:13px 0 4px;color:#C0903C;font-size:11px;letter-spacing:1px}
+.retail-product-card .product-brand{order:2;margin:0 0 5px;color:#0D3D35;font:700 10px/1.2 'DM Sans',Arial,sans-serif;letter-spacing:.08em}
+.retail-product-card .product-name{order:3;margin:0;min-height:40px;color:#26332E;font:700 14px/1.38 'DM Sans',Arial,sans-serif}
+.retail-product-card .product-price{order:4;display:flex;flex-direction:column;gap:2px;margin:12px 0 2px;color:#691F2D;font:700 21px/1.05 'DM Sans',Arial,sans-serif}
+.retail-product-card .product-price small{font:500 10px/1 'DM Sans',Arial,sans-serif;color:#5C6B63}
+.retail-product-card .product-availability{order:5;display:block;margin:0;color:#7A817C;font-size:10px;line-height:1.35}
+.retail-product-card .card-actions{order:6;display:block;margin-top:auto;padding-top:14px}
+.retail-product-card .product-add{width:100%;min-height:42px;border:1px solid #0D3D35;border-radius:999px;background:transparent;color:#0D3D35;font:700 11px 'DM Sans',Arial,sans-serif;letter-spacing:.02em;text-transform:none;box-shadow:none}
+.retail-product-card .product-add:hover{background:#0D3D35;color:#fff}
+@media(max-width:850px){.retail-product-card .product-card-photo{height:220px}}
+@media(max-width:650px){.shelf-grid,.products-grid{gap:12px}.retail-product-card{padding:8px}.retail-product-card .product-card-photo{height:170px}.product-label{top:7px;left:7px;padding:4px 5px;font-size:6px}.retail-product-card .favorite-mark{top:7px;right:7px;width:23px;height:23px;font-size:11px}.retail-product-card .product-rating{margin:9px 0 3px;font-size:8px}.retail-product-card .product-brand{font-size:8px}.retail-product-card .product-name{min-height:36px;font-size:12px}.retail-product-card .product-price{margin-top:9px;font-size:17px}.retail-product-card .product-availability{font-size:8px;min-height:22px}.retail-product-card .card-actions{padding-top:10px}.retail-product-card .product-add{min-height:35px;font-size:9px}}
 
