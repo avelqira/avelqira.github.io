@@ -4,7 +4,7 @@
   const money=value=>Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
   const dialog=document.createElement('dialog');dialog.setAttribute('aria-labelledby','order-result-title');
   dialog.style.cssText='border:1px solid #e5c582;border-radius:16px;max-width:420px;width:calc(100vw - 40px);background:#fffdf9;color:#342a29;padding:24px;font:15px/1.55 system-ui';
-  dialog.innerHTML='<h2 id="order-result-title" style="color:#691f2d;margin-top:0">Seu pedido</h2><p data-status role="status" aria-live="polite"></p><p data-detail></p><a data-continue target="_blank" rel="noopener noreferrer" hidden style="display:block;background:#0d3d35;color:white;padding:12px;text-align:center;border-radius:8px;text-decoration:none">Continuar no WhatsApp</a><button data-retry type="button" hidden>Tentar registrar novamente</button><button data-close type="button" style="margin-top:16px;padding:10px">Fechar</button>';
+  dialog.innerHTML='<h2 id="order-result-title" style="color:#691f2d;margin-top:0">Seu pedido</h2><p data-status role="status" aria-live="polite"></p><p data-detail></p><a data-continue target="_blank" rel="noopener noreferrer" hidden style="background:#0d3d35;color:white;padding:12px;text-align:center;border-radius:8px;text-decoration:none">Continuar no WhatsApp</a><button data-retry type="button" hidden>Tentar registrar novamente</button><button data-close type="button" style="margin-top:16px;padding:10px">Fechar</button>';
   document.body.append(dialog);
   const status=dialog.querySelector('[data-status]'),detail=dialog.querySelector('[data-detail]'),link=dialog.querySelector('a'),retry=dialog.querySelector('[data-retry]');
   let busy=false,current=null,memoryIntent=null;
